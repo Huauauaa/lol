@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>召唤师峡谷 · 峡谷漫游</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three.module.js",
+          "three/addons/": "./vendor/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+      <div class="vignette"></div>
+
+      <header class="panel title-panel" id="title-panel">
+        <div class="eyebrow">SUMMONER'S RIFT</div>
+        <h1>召唤师峡谷</h1>
+        <div class="subtitle">一个召唤师的脚步 · 峡谷漫游</div>
+        <div class="rule"></div>
+        <div class="tip" id="location-label">蓝方基地 · 泉水</div>
+      </header>
+
+      <aside class="panel controls-panel" id="controls-panel">
+        <div class="panel-heading">行走指南</div>
+        <div class="key-row"><span class="key">W A S D</span><span>行走</span></div>
+        <div class="key-row"><span class="key">SHIFT</span><span>疾行</span></div>
+        <div class="key-row"><span class="key">鼠标拖拽</span><span>转动视角</span></div>
+        <div class="key-row"><span class="key">滚轮</span><span>拉近 / 拉远</span></div>
+        <div class="key-row"><span class="key">V</span><span>第一人称</span></div>
+        <div class="key-row"><span class="key">O</span><span>俯视地图</span></div>
+        <div class="key-row"><span class="key">H</span><span>隐藏界面</span></div>
+      </aside>
+
+      <div class="minimap-wrap panel" id="minimap-wrap">
+        <canvas id="minimap" width="184" height="184"></canvas>
+        <div class="minimap-label">峡谷地图</div>
+      </div>
+
+      <div class="mode-indicator" id="mode-indicator">第三人称</div>
+
+      <div class="loading" id="loading">
+        <div class="loading-mark">✦</div>
+        <div>正在展开峡谷……</div>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
